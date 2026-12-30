@@ -119,7 +119,7 @@ footer b{color:#fff}
         <li>Choose your edition above (English, Roman Urdu, Hindi, German, Spanish, Japanese, Korean or Brazilian Portuguese).</li>
         <li>Send <b>$14.99</b> using one of the payment options below.</li>
         <li>Email your payment proof (screenshot or transaction ID) to <a href="mailto:sarrangofficial@gmail.com">sarrangofficial@gmail.com</a> and write which language edition you want.</li>
-        <li>After your payment confirms, the book PDF is sent to you by email.</li>
+        <li>After your payment confirms, the PDF download link/file is sent to your email — download it and read on your phone or computer.</li>
       </ol>
     </div>
 
@@ -198,8 +198,8 @@ footer b{color:#fff}
 
 <section style="padding-top:0">
   <div class="wrap">
-    <h2>Coming soon to Automation Playbooks</h2>
-    <p class="lead">New shelves are in preparation. These are not on sale yet — when each playbook is ready, it will appear above with its own edition cards.</p>
+    <h2>More playbooks in preparation</h2>
+    <p class="lead">New shelves are being prepared. When each playbook is ready, it will appear above with its own edition cards.</p>
     <div class="soon" id="soon-shelves"></div>
   </div>
 </section>
@@ -208,7 +208,7 @@ footer b{color:#fff}
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>What format is the book?</summary><p>A PDF you can read on your phone or computer. All 16 parts included in every edition: English 87 pages, Roman Urdu 91, Hindi 82, German 82, Spanish 74, Japanese 97, Korean 81, Brazilian Portuguese 78.</p></details>
-    <details><summary>How do I get it after buying?</summary><p>Pay directly using any option in <a href="#payment">Payment Options</a> above (PayPal, Payoneer or crypto), then email your payment proof and the language edition you want — the PDF is sent to you after payment confirms. Gumroad checkout with instant delivery is coming soon.</p></details>
+    <details><summary>How do I get it after buying?</summary><p>Pay directly using any option in <a href="#payment">Payment Options</a> above (PayPal, Payoneer or crypto), then email your payment proof and the language edition you want — after your payment confirms, the PDF download link/file is sent to your email, so you can download and read the book on your phone or computer.</p></details>
     <details><summary>Which language should I choose?</summary><p>The first series is available in 8 language editions: English, Roman Urdu, Hindi, German, Spanish, Japanese, Korean and Brazilian Portuguese. Pick the edition whose explanations you read most easily — in every edition, tool names, button names and prompts are in English exactly as on screen.</p></details>
     <details><summary>Do I need paid tools?</summary><p>The workflow is built around ChatGPT, CapCut and YouTube on a phone. Where a tool has a free tier, the steps use it; the book marks every setting so you can follow along.</p></details>
     <details><summary>Is this a video course?</summary><p>No — it is a written step-by-step guide. That is the point: every step, prompt and setting is on paper, so you never have to scrub through a video to find one button.</p></details>
@@ -219,15 +219,16 @@ footer b{color:#fff}
   <div class="wrap">
     <p><b>Automation Playbooks</b> — step-by-step playbooks for YouTube, Facebook and TikTok automation, trading and more.</p>
     <p>First series: <b>Chinese Clips commentary</b> — 8 language editions by <b>Victor Hale</b> and <b>Aijaz Ahmed</b></p>
-    <p>Direct payment via PayPal, Payoneer and crypto — see <a href="#payment" style="color:#ffc21c">Payment Options</a>. Gumroad checkout coming soon.</p>
+    <p>Direct payment via PayPal, Payoneer and crypto — see <a href="#payment" style="color:#ffc21c">Payment Options</a>. After payment confirms, the PDF download is sent to your email.</p>
   </div>
 </footer>
 
 <script src="books.js"></script>
 <script>
 /* Renders shelves + cards from books.js. No build step.
-   A book with an empty or REPLACE-ME paymentLink shows
-   "Coming soon" with no buy button, automatically. */
+   A book with an empty or REPLACE-ME paymentLink shows the
+   direct-payment button only; a real paymentLink adds the
+   instant-download checkout button above it, automatically. */
 (function () {
   function esc(t) {
     return String(t == null ? "" : t)
@@ -253,7 +254,7 @@ footer b{color:#fff}
           esc(book.buyLabel || "Buy now") + "</a>" +
         '<p class="note">' + esc(STORE.checkoutNote) + "</p>" + direct
       : direct +
-        '<p class="note">Gumroad checkout coming soon — direct payment is available now.</p>';
+        '<p class="note">Direct payment is live now — after payment confirms, the PDF download is sent to your email.</p>';
     return '<article class="card">' +
       '<span class="langtag">' + esc(book.language) + "</span>" +
       '<img src="' + esc(book.cover) + '" alt="' + esc(book.title) +
@@ -275,7 +276,7 @@ footer b{color:#fff}
         '<div class="grid">' + books.map(card).join("") + "</div>" +
         "</div></section>";
     } else {
-      soonHtml += "<div>" + '<span class="tag">Coming soon</span>' +
+      soonHtml += "<div>" + '<span class="tag">In preparation</span>' +
         "<b>" + esc(cat.name) + "</b><p>" + esc(cat.blurb) + "</p></div>";
     }
   });
