@@ -53,7 +53,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-en.jpg",
     pages: 87,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "Buy the English edition",
     description: [
       "All 16 parts in one PDF",
@@ -91,7 +91,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-roman-urdu.jpg",
     pages: 91,
-    price: "$14.99",            /* PRICE PLACEHOLDER: Roman Urdu price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "Roman Urdu edition khareeden",
     description: [
       "Saaray 16 parts ek hi PDF mein",
@@ -112,7 +112,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-hi.jpg",
     pages: 82,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "हिंदी संस्करण खरीदें",
     description: [
       "सभी 16 पार्ट एक ही PDF में",
@@ -131,7 +131,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-de.jpg",
     pages: 82,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "Deutsche Ausgabe kaufen",
     description: [
       "Alle 16 Teile in einem PDF",
@@ -150,7 +150,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-es.jpg",
     pages: 74,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "Comprar la edición en español",
     description: [
       "Las 16 partes en un solo PDF",
@@ -169,7 +169,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-ja.jpg",
     pages: 97,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "日本語版を購入",
     description: [
       "全16パートを1つのPDFに収録",
@@ -188,7 +188,7 @@ const BOOKS = [
     category: "youtube-automation",
     cover: "assets/cover-pt-br.jpg",
     pages: 78,
-    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
     buyLabel: "Comprar a edição em português",
     description: [
       "Todas as 16 partes em um único PDF",
@@ -198,5 +198,24 @@ const BOOKS = [
     ],
     contents: [],               /* same 16 parts as the English edition */
     paymentLink: "https://gumroad.com/l/REPLACE-ME-PT-BR"
+  },
+
+  {
+    title: "중국 클립에 한국어 해설",
+    author: "Victor Hale",
+    language: "Korean",
+    category: "youtube-automation",
+    cover: "assets/cover-ko.jpg",
+    pages: 81,
+    price: "$14.99",            /* price confirmed Dec 30, 2026 */
+    buyLabel: "한국어판 구매하기",
+    description: [
+      "전체 16파트를 하나의 PDF에 수록",
+      "각 장은 짧은 요약으로 시작합니다: 무엇을 다루는지, 무엇을 할 수 있게 되는지, 어디에 쓰이는지",
+      "화살표 단계 흐름과 번호가 매겨진 절차",
+      "그대로 붙여넣는 완성형 프롬프트 — 표시된 부분만 바꾸어 보내세요"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-KO"
   }
 ];
