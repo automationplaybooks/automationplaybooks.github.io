@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automation Playbooks — Step-by-Step Guides for YouTube, Facebook, TikTok Automation, Trading &amp; More</title>
+<meta name="description" content="Automation Playbooks: step-by-step playbooks for YouTube automation, Facebook automation, TikTok automation, trading and more, in multiple languages. First series: Chinese Clips, English Commentary — 16 parts, ready-to-paste prompts. English edition by Victor Hale, Roman Urdu edition by Aijaz Ahmed.">
+<style>
+:root{--navy:#071a3a;--navy2:#0b2a5b;--yellow:#ffc21c;--red:#e63946;--ink:#14213d;--muted:#5b6b82;--bg:#f6f8fc;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:56px 0 44px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow{color:var(--yellow);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:2.6rem;line-height:1.15;margin:10px 0}
+h1 .hl{color:var(--yellow)}
+.sub{color:#cfe0f5;font-size:1.08rem;max-width:34em}
+.hero img{width:100%;max-width:340px;justify-self:center;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:999px;font-size:.85rem}
+section{padding:48px 0}
+h2{font-size:1.7rem;margin-bottom:14px}
+.lead{color:var(--muted);max-width:46em;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--card);border-radius:16px;padding:26px;box-shadow:0 6px 24px rgba(7,26,58,.08);display:flex;flex-direction:column}
+.card img{width:170px;border-radius:10px;margin-bottom:16px;align-self:center}
+.card h3{font-size:1.3rem;line-height:1.3}
+.author{color:var(--muted);margin:4px 0 12px}
+.card ul{margin:0 0 18px 18px;color:#33415c}
+.price{font-size:1.9rem;font-weight:800;margin-top:auto}
+.price small{font-size:.85rem;color:var(--muted);font-weight:500}
+.buy{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:15px;border-radius:12px;margin-top:12px}
+.buy:hover{background:#c92a37}
+.note{font-size:.85rem;color:var(--muted);text-align:center;margin-top:10px}
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.learn div{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(7,26,58,.06)}
+.learn b{color:var(--navy2)}
+.contents{background:var(--card);border-radius:16px;padding:10px 26px;box-shadow:0 6px 24px rgba(7,26,58,.08)}
+.contents li{list-style:none;padding:13px 0;border-bottom:1px solid #e6ecf5;display:flex;gap:14px}
+.contents li:last-child{border-bottom:none}
+.pnum{flex:0 0 74px;font-weight:800;color:var(--red)}
+.faq details{background:var(--card);border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:0 4px 16px rgba(7,26,58,.06)}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:#33415c;margin-top:8px}
+footer{background:var(--navy);color:#cfe0f5;padding:34px 0;text-align:center;font-size:.95rem}
+footer b{color:#fff}
+.brandbar{display:flex;align-items:center;gap:12px;margin-bottom:34px}
+.brandmark{background:var(--yellow);color:var(--navy);font-weight:900;border-radius:10px;padding:8px 12px;font-size:1.05rem;letter-spacing:.02em}
+.brandname{font-weight:800;font-size:1.15rem;letter-spacing:.01em}
+.brandtag{color:#cfe0f5;font-size:.9rem}
+.soon{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:22px}
+.soon div{background:var(--card);border:1.5px dashed #c4d2e6;border-radius:14px;padding:20px}
+.soon b{color:var(--navy2);display:block;margin-bottom:6px}
+.soon p{color:var(--muted);font-size:.95rem}
+.soon .tag{display:inline-block;background:#fff3d1;color:#8a6100;border:1px solid #f0d48a;font-weight:700;font-size:.78rem;padding:2px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
+.langs{display:flex;flex-wrap:wrap;gap:8px}
+.langs span{background:var(--card);border:1.5px dashed #c4d2e6;color:var(--muted);padding:6px 14px;border-radius:999px;font-size:.92rem;font-weight:600}
+@media(max-width:760px){.hero,.grid,.learn,.soon{grid-template-columns:1fr}h1{font-size:2rem}.hero img{max-width:260px}}
+.soonbtn{display:block;text-align:center;background:#eef2f9;color:var(--muted);font-weight:800;font-size:1.05rem;padding:15px;border-radius:12px;margin-top:12px;border:1.5px dashed #c4d2e6}
+.langtag{display:inline-block;background:#eef2f9;color:var(--navy2);font-weight:700;font-size:.78rem;padding:2px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brandbar">
+      <span class="brandmark">AP</span>
+      <span><span class="brandname">Automation Playbooks</span><br><span class="brandtag">Step-by-step playbooks · multiple languages</span></span>
+    </div>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">Automation Playbooks · First Series</p>
+      <h1>Step-by-step playbooks for <span class="hl">automation</span> — and more</h1>
+      <p class="sub">Automation Playbooks publishes complete, written-out guides for YouTube automation, Facebook automation, TikTok automation, trading and more — every step in order, with exact settings and ready-to-paste prompts, in multiple languages. Our first shelf is below: <b>Chinese Clips, English Commentary</b> — find a viral Chinese clip, rewrite its script, generate the voice, edit on your phone, add captions, thumbnail and SEO, with nothing left to guess.</p>
+      <div class="badges">
+        <span>YouTube automation</span><span>Facebook automation</span><span>TikTok automation</span>
+        <span>Trading</span><span>Multiple languages</span><span>PDF download</span>
+      </div>
+    </div>
+    <img src="assets/cover-artwork.jpg" alt="Book cover artwork: a smartphone playing a Chinese street clip, voice waveform and speech bubbles in different languages">
+  </div>
+</header>
+
+<!-- Book shelves are rendered automatically from books.js.
+     To add a book or a payment link, edit books.js only. -->
+<div id="shelves"></div>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>What you will learn</h2>
+    <div class="learn">
+      <div><b>Find the clip</b><p>Study Shorts that already get views, build a source list, pick a proven clip and trace the original.</p></div>
+      <div><b>Rewrite the script</b><p>Complete ChatGPT prompts that turn a clip into a clean English commentary script.</p></div>
+      <div><b>Make the voice</b><p>Generate the voiceover and fit it to the clip, including a full Arabic-voiceover workflow.</p></div>
+      <div><b>Edit on mobile</b><p>CapCut editing, styled captions, removing endings, and aligning voice to picture.</p></div>
+      <div><b>Thumbnail &amp; SEO</b><p>A thumbnail master prompt, plus titles and descriptions generated with ChatGPT.</p></div>
+      <div><b>Channel setup &amp; fixes</b><p>Brand account conversion, bulk channel management, and fixing the 0-views problem.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Contents — all 16 parts</h2>
+    <p class="lead">Each part is its own separated section in the book, with its own summary, tools list and step flow.</p>
+    <ol class="contents" id="contents-list"></ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Who this is for</h2>
+    <p class="lead">Beginners who want the whole commentary-Shorts workflow written down in one place — no hunting through videos, no guessing which button comes next. Everything is shown on a phone with free or common tools: ChatGPT, CapCut, YouTube and a voice tool. If you can copy, paste and follow numbered steps, you can follow this book.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Coming soon to Automation Playbooks</h2>
+    <p class="lead">New shelves are in preparation. These are not on sale yet — when each playbook is ready, it will appear above with its own edition cards.</p>
+    <div class="soon" id="soon-shelves"></div>
+  </div>
+</section>
+
+<section style="padding-top:0" class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>What format is the book?</summary><p>A PDF you can read on your phone or computer. All 16 parts included in every edition: English 87 pages, Roman Urdu 91, Hindi 82, German 82, Spanish 74, Japanese 97, Brazilian Portuguese 78.</p></details>
+    <details><summary>How do I get it after buying?</summary><p>Checkout and delivery are handled by Gumroad. After payment you get an instant download link, and the book stays in your Gumroad library.</p></details>
+    <details><summary>Which language should I choose?</summary><p>The first series is available in 7 language editions: English, Roman Urdu, Hindi, German, Spanish, Japanese and Brazilian Portuguese. Pick the edition whose explanations you read most easily — in every edition, tool names, button names and prompts are in English exactly as on screen.</p></details>
+    <details><summary>Do I need paid tools?</summary><p>The workflow is built around ChatGPT, CapCut and YouTube on a phone. Where a tool has a free tier, the steps use it; the book marks every setting so you can follow along.</p></details>
+    <details><summary>Is this a video course?</summary><p>No — it is a written step-by-step guide. That is the point: every step, prompt and setting is on paper, so you never have to scrub through a video to find one button.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Automation Playbooks</b> — step-by-step playbooks for YouTube, Facebook and TikTok automation, trading and more.</p>
+    <p>First series: <b>Chinese Clips commentary</b> — 7 language editions by <b>Victor Hale</b> and <b>Aijaz Ahmed</b></p>
+    <p>Checkout and delivery via Gumroad.</p>
+  </div>
+</footer>
+
+<script src="books.js"></script>
+<script>
+/* Renders shelves + cards from books.js. No build step.
+   A book with an empty or REPLACE-ME paymentLink shows
+   "Coming soon" with no buy button, automatically. */
+(function () {
+  function esc(t) {
+    return String(t == null ? "" : t)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+  function isLive(book) {
+    var link = (book.paymentLink || "").trim();
+    return link !== "" && link.indexOf("REPLACE-ME") === -1;
+  }
+  function card(book) {
+    var live = isLive(book);
+    var meta = "by <b>" + esc(book.author) + "</b> · " + esc(book.language) + " edition" +
+      (book.pages ? " · " + esc(book.pages) + " pages" : "");
+    var bullets = (book.description || []).map(function (d) {
+      return "<li>" + esc(d) + "</li>";
+    }).join("");
+    var action = live
+      ? '<a class="buy" href="' + esc(book.paymentLink) + '">' +
+          esc(book.buyLabel || "Buy now") + "</a>" +
+        '<p class="note">' + esc(STORE.checkoutNote) + "</p>"
+      : '<span class="soonbtn">Coming soon</span>' +
+        '<p class="note">Not on sale yet.</p>';
+    return '<article class="card">' +
+      '<span class="langtag">' + esc(book.language) + "</span>" +
+      '<img src="' + esc(book.cover) + '" alt="' + esc(book.title) +
+        " — " + esc(book.language) + " edition cover by " + esc(book.author) + '">' +
+      "<h3>" + esc(book.title) + "</h3>" +
+      '<p class="author">' + meta + "</p>" +
+      "<ul>" + bullets + "</ul>" +
+      '<p class="price">' + esc(book.price) + " <small>one-time · PDF</small></p>" +
+      action + "</article>";
+  }
+
+  var shelvesHtml = "", soonHtml = "";
+  CATEGORIES.forEach(function (cat) {
+    var books = BOOKS.filter(function (b) { return b.category === cat.id; });
+    if (books.length) {
+      shelvesHtml += '<section><div class="wrap">' +
+        "<h2>" + esc(cat.name) + "</h2>" +
+        '<p class="lead">' + esc(cat.blurb) + "</p>" +
+        '<div class="grid">' + books.map(card).join("") + "</div>" +
+        "</div></section>";
+    } else {
+      soonHtml += "<div>" + '<span class="tag">Coming soon</span>' +
+        "<b>" + esc(cat.name) + "</b><p>" + esc(cat.blurb) + "</p></div>";
+    }
+  });
+  document.getElementById("shelves").innerHTML = shelvesHtml;
+  document.getElementById("soon-shelves").innerHTML = soonHtml;
+
+  /* Contents list: first book that has one. */
+  var withContents = BOOKS.filter(function (b) {
+    return b.contents && b.contents.length;
+  })[0];
+  if (withContents) {
+    document.getElementById("contents-list").innerHTML =
+      withContents.contents.map(function (part, i) {
+        return '<li><span class="pnum">Part ' + (i + 1) + "</span><span>" +
+          esc(part) + "</span></li>";
+      }).join("");
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+/* ============================================================
+   Automation Playbooks — BOOK CATALOGUE (edit ONLY this file)
+   ============================================================
+
+   HOW TO ADD A NEW BOOK (3 steps):
+   1. Copy one whole { ... } book block below and paste it
+      inside the BOOKS list. Change title, author, language,
+      price, description and contents.
+   2. Put the book's cover image inside the assets/ folder and
+      write its path in "cover" (example: "assets/cover-en.jpg").
+   3. Paste the book's Gumroad payment link in "paymentLink"
+      (example: "https://gumroad.com/l/my-book").
+      -> The Buy button appears by itself.
+      -> If paymentLink is empty "" or still contains
+         "REPLACE-ME", the card shows "Coming soon"
+         and NO buy button. That is automatic.
+
+   HOW TO ADD A NEW CATEGORY (shelf):
+   Copy one { ... } block in CATEGORIES, give it a short "id"
+   and a "name". Then use that id in a book's "category".
+   A category with no books shows as "Coming soon".
+
+   Do not remove commas between blocks. Keep quotes " " around
+   every text value.
+   ============================================================ */
+
+const STORE = {
+  name: "Automation Playbooks",
+  tagline: "Step-by-step playbooks · multiple languages",
+  checkoutNote: "Secure checkout and instant delivery via Gumroad."
+};
+
+/* Shelves, in the order they appear on the page. */
+const CATEGORIES = [
+  { id: "youtube-automation",  name: "YouTube Automation",
+    blurb: "Step-by-step playbooks for building and running automated YouTube channels." },
+  { id: "facebook-automation", name: "Facebook Automation",
+    blurb: "Step-by-step playbooks for Facebook pages, reels and automated posting workflows." },
+  { id: "tiktok-automation",   name: "TikTok Automation",
+    blurb: "Step-by-step playbooks for automated TikTok content workflows." },
+  { id: "trading",             name: "Trading",
+    blurb: "Step-by-step playbooks on trading tools, setups and workflows." }
+];
+
+/* One block per book. Copy a block to add a book. */
+const BOOKS = [
+
+  /* ---------- First series: Chinese Clips (YouTube Automation) ---------- */
+  {
+    title: "Chinese Clips, English Commentary",
+    author: "Victor Hale",
+    language: "English",
+    category: "youtube-automation",
+    cover: "assets/cover-en.jpg",
+    pages: 87,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "Buy the English edition",
+    description: [
+      "All 16 parts in one PDF",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send",
+      "Sample: Part 6 shows the full Arabic-voiceover workflow, step by step"
+    ],
+    contents: [
+      "Viral Commentary Shorts — Find the Clip, Rewrite the Script, Make the Voice",
+      "Pure Chinese Commentary Shorts — Course Roadmap, Channel Proof, Monetization Route and Niche Selection",
+      "Movie Recap Shorts — Find, Rewrite, Voice and Edit on Mobile",
+      "YouTube Chinese Commentary Shorts Automation — Channel Setup and Content Research",
+      "Thumbnail Master Prompt — Copy a Working Thumbnail Style with Gemini",
+      "Turn an English Script into an Arabic Voiceover Video",
+      "Competitor Data to Viral Idea, Script, SEO and Visual Keywords",
+      "Edit a Vertical Commentary Short in CapCut on Mobile",
+      "Judge the Movie Explanation Niche Before Entering It",
+      "From Finished Script to Production: Visuals, Voiceover and Assembly",
+      "British Nostalgia / Old Cars Channel: Four-Tool Workflow and 10 Viral Ideas",
+      "Convert Your YouTube Channel to a Brand Account",
+      "The 0 Views Problem: How to Fix a Channel That Gets No Views",
+      "Manage Channels in Bulk With Editor Access",
+      "SEO & Descriptions: Generate Your Video Description With ChatGPT",
+      "Old Car Historic Niche: Channel Creation + Settings"
+    ],
+    /* PAYMENT LINK: replace with the real Gumroad link to switch the Buy button on */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-EN"
+  },
+
+  {
+    title: "Chinese Clips par English Commentary",
+    author: "Aijaz Ahmed",
+    language: "Roman Urdu",
+    category: "youtube-automation",
+    cover: "assets/cover-roman-urdu.jpg",
+    pages: 91,
+    price: "$14.99",            /* PRICE PLACEHOLDER: Roman Urdu price to confirm */
+    buyLabel: "Roman Urdu edition khareeden",
+    description: [
+      "Saaray 16 parts ek hi PDF mein",
+      "Har chapter ki shuruaat mein short summary: is chapter mein kya hoga, kya kar sakenge, kis kaam aayega",
+      "Arrow step flows, phir numbered steps",
+      "Poora ready-to-paste prompt har jagah — sirf nishan wali cheez badlen aur bhej den",
+      "Sample: Part 6 mein Arabic voiceover ka poora tareeqa step by step"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    /* PAYMENT LINK: replace with the real Gumroad link to switch the Buy button on */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-UR"
+  },
+
+  {
+    title: "चीनी क्लिप्स पर हिंदी कमेंट्री",
+    author: "Aijaz Ahmed",
+    language: "Hindi",
+    category: "youtube-automation",
+    cover: "assets/cover-hi.jpg",
+    pages: 82,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "हिंदी संस्करण खरीदें",
+    description: [
+      "सभी 16 पार्ट एक ही PDF में",
+      "हर अध्याय की शुरुआत में छोटा सारांश: इसमें क्या होगा, क्या कर सकेंगे, किस काम आएगा",
+      "तीर (→) स्टेप फ़्लो, फिर क्रमांकित स्टेप्स",
+      "पूरे तैयार-टू-पेस्ट प्रॉम्प्ट — निशान वाली चीज़ बदलें और भेज दें"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-HI"
+  },
+
+  {
+    title: "Chinesische Clips, deutscher Kommentar",
+    author: "Victor Hale",
+    language: "German",
+    category: "youtube-automation",
+    cover: "assets/cover-de.jpg",
+    pages: 82,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "Deutsche Ausgabe kaufen",
+    description: [
+      "Alle 16 Teile in einem PDF",
+      "Jedes Kapitel beginnt mit einer kurzen Zusammenfassung: Inhalt, Lernziel, Nutzen",
+      "Pfeil-Schrittfolgen, dann nummerierte Schritte",
+      "Komplette Prompts zum Kopieren und Einfügen — markierte Stellen ersetzen und senden"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-DE"
+  },
+
+  {
+    title: "Clips chinos, comentario en español",
+    author: "Victor Hale",
+    language: "Spanish",
+    category: "youtube-automation",
+    cover: "assets/cover-es.jpg",
+    pages: 74,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "Comprar la edición en español",
+    description: [
+      "Las 16 partes en un solo PDF",
+      "Cada capítulo abre con un resumen corto: qué cubre, qué podrás hacer, para qué sirve",
+      "Flujos de pasos con flechas, luego pasos numerados",
+      "Prompts completos listos para pegar — reemplaza lo marcado y envía"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-ES"
+  },
+
+  {
+    title: "中国クリップに日本語解説",
+    author: "Victor Hale",
+    language: "Japanese",
+    category: "youtube-automation",
+    cover: "assets/cover-ja.jpg",
+    pages: 97,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "日本語版を購入",
+    description: [
+      "全16パートを1つのPDFに収録",
+      "各章の冒頭に短い概要:内容、できるようになること、使いどころ",
+      "矢印ステップフローと番号付き手順",
+      "そのまま貼れる完全なプロンプト — 印の部分を置き換えて送信するだけ"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-JA"
+  },
+
+  {
+    title: "Clipes chineses, comentários em português",
+    author: "Victor Hale",
+    language: "Brazilian Portuguese",
+    category: "youtube-automation",
+    cover: "assets/cover-pt-br.jpg",
+    pages: 78,
+    price: "$14.99",            /* PRICE PLACEHOLDER: final price to confirm */
+    buyLabel: "Comprar a edição em português",
+    description: [
+      "Todas as 16 partes em um único PDF",
+      "Cada capítulo abre com um resumo curto: o que cobre, o que você vai conseguir fazer, para que serve",
+      "Fluxos de passos com setas, depois passos numerados",
+      "Prompts completos prontos para colar — troque as partes marcadas e envie"
+    ],
+    contents: [],               /* same 16 parts as the English edition */
+    paymentLink: "https://gumroad.com/l/REPLACE-ME-PT-BR"
+  }
+];
