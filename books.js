@@ -103,7 +103,7 @@ const BOOKS = [
     ],
     contents: [],               /* same 16 parts as the English edition */
     /* PAYMENT LINK: replace with the real Gumroad link to switch the Buy button on */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-UR"
+    paymentLink: "https://automationplaybook.gumroad.com/l/mwahws"
   },
 
   {
@@ -122,7 +122,7 @@ const BOOKS = [
       "पूरे तैयार-टू-पेस्ट प्रॉम्प्ट — निशान वाली चीज़ बदलें और भेज दें"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-HI"
+    paymentLink: "https://automationplaybook.gumroad.com/l/eurpr"
   },
 
   {
@@ -141,7 +141,7 @@ const BOOKS = [
       "Komplette Prompts zum Kopieren und Einfügen — markierte Stellen ersetzen und senden"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-DE"
+    paymentLink: "https://automationplaybook.gumroad.com/l/kalzmv"
   },
 
   {
@@ -160,7 +160,7 @@ const BOOKS = [
       "Prompts completos listos para pegar — reemplaza lo marcado y envía"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-ES"
+    paymentLink: "https://automationplaybook.gumroad.com/l/abbxt"
   },
 
   {
@@ -179,7 +179,7 @@ const BOOKS = [
       "そのまま貼れる完全なプロンプト — 印の部分を置き換えて送信するだけ"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-JA"
+    paymentLink: "https://automationplaybook.gumroad.com/l/oepcks"
   },
 
   {
@@ -198,7 +198,7 @@ const BOOKS = [
       "Prompts completos prontos para colar — troque as partes marcadas e envie"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-PT-BR"
+    paymentLink: "https://automationplaybook.gumroad.com/l/hxahvx"
   },
 
   {
@@ -217,6 +217,6 @@ const BOOKS = [
       "그대로 붙여넣는 완성형 프롬프트 — 표시된 부분만 바꾸어 보내세요"
     ],
     contents: [],               /* same 16 parts as the English edition */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-KO"
+    paymentLink: "https://automationplaybook.gumroad.com/l/giqeh"
   }
 ];
