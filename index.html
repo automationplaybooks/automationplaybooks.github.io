@@ -30,9 +30,11 @@ h2{font-size:1.7rem;margin-bottom:14px}
 .card ul{margin:0 0 18px 18px;color:#33415c}
 .price{font-size:1.9rem;font-weight:800;margin-top:auto}
 .price small{font-size:.85rem;color:var(--muted);font-weight:500}
-.buy{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;padding:15px;border-radius:12px;margin-top:12px}
+.buy{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem;padding:18px;border-radius:12px;margin-top:12px}
 .buy:hover{background:#c92a37}
-.note{font-size:.85rem;color:var(--muted);text-align:center;margin-top:10px}
+.note{font-size:.9rem;color:var(--muted);text-align:center;margin-top:10px}
+.otherpay{display:block;text-align:center;font-size:.88rem;color:var(--muted);margin-top:12px}
+.otherpay:hover{color:var(--navy2)}
 .learn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .learn div{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(7,26,58,.06)}
 .learn b{color:var(--navy2)}
@@ -110,7 +112,8 @@ footer b{color:#fff}
 
 <section id="payment" style="padding-top:0">
   <div class="wrap">
-    <h2>Payment Options — How to Buy</h2>
+    <h2>Other Payment Options</h2>
+    <p class="lead"><b>Most buyers use the Buy Now button above — instant download. These options are only if you prefer to pay directly.</b></p>
     <p class="lead">Every edition is <b>$14.99</b>. You can pay directly using any option below — PayPal, Payoneer bank transfer, or crypto. Use the Copy button next to each detail so nothing is typed wrong.</p>
 
     <div class="howto">
@@ -208,7 +211,7 @@ footer b{color:#fff}
   <div class="wrap">
     <h2>Questions</h2>
     <details><summary>What format is the book?</summary><p>A PDF you can read on your phone or computer. All 16 parts included in every edition: English 87 pages, Roman Urdu 91, Hindi 82, German 82, Spanish 74, Japanese 97, Korean 81, Brazilian Portuguese 78.</p></details>
-    <details><summary>How do I get it after buying?</summary><p>Pay directly using any option in <a href="#payment">Payment Options</a> above (PayPal, Payoneer or crypto), then email your payment proof and the language edition you want — after your payment confirms, the PDF download link/file is sent to your email, so you can download and read the book on your phone or computer.</p></details>
+    <details><summary>How do I get it after buying?</summary><p>Tap <b>Buy Now</b> on your edition and pay — the PDF downloads instantly after payment. If you prefer to pay directly (PayPal, Payoneer or crypto), see <a href="#payment">Other Payment Options</a> and email your payment proof with the language you want; the PDF is then sent to your email.</p></details>
     <details><summary>Which language should I choose?</summary><p>The first series is available in 8 language editions: English, Roman Urdu, Hindi, German, Spanish, Japanese, Korean and Brazilian Portuguese. Pick the edition whose explanations you read most easily — in every edition, tool names, button names and prompts are in English exactly as on screen.</p></details>
     <details><summary>Do I need paid tools?</summary><p>The workflow is built around ChatGPT, CapCut and YouTube on a phone. Where a tool has a free tier, the steps use it; the book marks every setting so you can follow along.</p></details>
     <details><summary>Is this a video course?</summary><p>No — it is a written step-by-step guide. That is the point: every step, prompt and setting is on paper, so you never have to scrub through a video to find one button.</p></details>
@@ -219,16 +222,16 @@ footer b{color:#fff}
   <div class="wrap">
     <p><b>Automation Playbooks</b> — step-by-step playbooks for YouTube, Facebook and TikTok automation, trading and more.</p>
     <p>First series: <b>Chinese Clips commentary</b> — 8 language editions by <b>Victor Hale</b> and <b>Aijaz Ahmed</b></p>
-    <p>Direct payment via PayPal, Payoneer and crypto — see <a href="#payment" style="color:#ffc21c">Payment Options</a>. After payment confirms, the PDF download is sent to your email.</p>
+    <p>Tap <b>Buy Now</b> on any edition — instant PDF download after payment. Prefer to pay directly? See <a href="#payment" style="color:#ffc21c">Other Payment Options</a>.</p>
   </div>
 </footer>
 
 <script src="books.js"></script>
 <script>
 /* Renders shelves + cards from books.js. No build step.
-   A book with an empty or REPLACE-ME paymentLink shows the
-   direct-payment button only; a real paymentLink adds the
-   instant-download checkout button above it, automatically. */
+   A book with a real paymentLink shows ONE big Buy Now button
+   (instant download) plus a small Other payment options link.
+   Empty/REPLACE-ME shows a Buy direct button to #payment. */
 (function () {
   function esc(t) {
     return String(t == null ? "" : t)
@@ -246,15 +249,14 @@ footer b{color:#fff}
     var bullets = (book.description || []).map(function (d) {
       return "<li>" + esc(d) + "</li>";
     }).join("");
-    var direct = '<a class="directbtn" href="#payment">Buy direct — ' +
-      esc(book.price) + "</a>" +
-      '<p class="note">PayPal, Payoneer or crypto — see Payment Options below.</p>';
     var action = live
-      ? '<a class="buy" href="' + esc(book.paymentLink) + '">' +
-          esc(book.buyLabel || "Buy now") + "</a>" +
-        '<p class="note">' + esc(STORE.checkoutNote) + "</p>" + direct
-      : direct +
-        '<p class="note">Direct payment is live now — after payment confirms, the PDF download is sent to your email.</p>';
+      ? '<a class="buy" href="' + esc(book.paymentLink) + '">Buy Now — ' +
+          esc(book.price) + "</a>" +
+        '<p class="note">Instant PDF download after payment</p>' +
+        '<a class="otherpay" href="#payment">Other payment options</a>'
+      : '<a class="buy" href="#payment">Buy direct — ' +
+          esc(book.price) + "</a>" +
+        '<p class="note">PayPal, Payoneer or crypto — PDF sent to your email after payment confirms.</p>';
     return '<article class="card">' +
       '<span class="langtag">' + esc(book.language) + "</span>" +
       '<img src="' + esc(book.cover) + '" alt="' + esc(book.title) +

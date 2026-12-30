@@ -12,13 +12,14 @@
       (example: "https://gumroad.com/l/my-book").
       -> The Buy button appears by itself.
       -> If paymentLink is empty "" or still contains
-         "REPLACE-ME", the card shows "Coming soon"
-         and NO buy button. That is automatic.
+         "REPLACE-ME", the card shows a "Buy direct"
+         button to the Payment Options section instead.
+         That is automatic.
 
    HOW TO ADD A NEW CATEGORY (shelf):
    Copy one { ... } block in CATEGORIES, give it a short "id"
    and a "name". Then use that id in a book's "category".
-   A category with no books shows as "Coming soon".
+   A category with no books shows as "In preparation".
 
    Do not remove commas between blocks. Keep quotes " " around
    every text value.
@@ -27,7 +28,7 @@
 const STORE = {
   name: "Automation Playbooks",
   tagline: "Step-by-step playbooks · multiple languages",
-  checkoutNote: "Secure checkout and instant delivery via Gumroad."
+  checkoutNote: "Instant PDF download after payment"
 };
 
 /* Shelves, in the order they appear on the page. */
@@ -81,7 +82,7 @@ const BOOKS = [
       "Old Car Historic Niche: Channel Creation + Settings"
     ],
     /* PAYMENT LINK: replace with the real Gumroad link to switch the Buy button on */
-    paymentLink: "https://gumroad.com/l/REPLACE-ME-EN"
+    paymentLink: "https://automationplaybook.gumroad.com/l/xyqkxe"
   },
 
   {
