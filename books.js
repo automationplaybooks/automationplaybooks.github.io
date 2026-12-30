@@ -35,6 +35,8 @@ const STORE = {
 const CATEGORIES = [
   { id: "youtube-automation",  name: "YouTube Automation",
     blurb: "Step-by-step playbooks for building and running automated YouTube channels." },
+  { id: "ai-tools",            name: "AI Tools & Prompt Engineering",
+    blurb: "Step-by-step playbooks for ChatGPT prompts, AI tools and building projects with AI." },
   { id: "facebook-automation", name: "Facebook Automation",
     blurb: "Step-by-step playbooks for Facebook pages, reels and automated posting workflows." },
   { id: "tiktok-automation",   name: "TikTok Automation",
@@ -218,5 +220,56 @@ const BOOKS = [
     ],
     contents: [],               /* same 16 parts as the English edition */
     paymentLink: "https://automationplaybook.gumroad.com/l/giqeh"
+  },
+
+  /* ---------- Second series: AI Prompt Engineering ---------- */
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "English",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-en.jpg",
+    pages: 85,
+    price: "$14.99",
+    buyLabel: "Buy the English edition",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [
+      "Intro to ChatGPT and Tools",
+      "Writing Good Prompts and Search",
+      "Image Generation",
+      "The o1 Model and Data Analysis",
+      "Summary and Perplexity",
+      "Build Full-Stack Projects with ChatGPT — Five Small Apps, Step by Step",
+      "Build Full-Stack Projects with ChatGPT — Part 7",
+      "A Firebase Book Store, Step by Step",
+      "Build Full-Stack Projects with ChatGPT — Part 9",
+      "Build Creative Projects with ChatGPT",
+      "Build a Full-Stack App with ChatGPT"
+    ],
+    paymentLink: "https://automationplaybook.gumroad.com/l/ai-prompt-engineering-english"
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Aijaz Ahmed",
+    language: "Roman Urdu",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-roman-urdu.jpg",
+    pages: 89,
+    price: "$14.99",
+    buyLabel: "Roman Urdu edition khareeden",
+    description: [
+      "Saaray 11 parts ek hi PDF mein — ChatGPT prompts, image generation, data analysis aur full-stack projects",
+      "Har chapter ki shuruaat mein short summary: is chapter mein kya hoga, kya kar sakenge, kis kaam aayega",
+      "Arrow step flows, phir numbered steps",
+      "Poora ready-to-paste prompt har jagah — sirf nishan wali cheez badlen aur bhej den"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: "https://automationplaybook.gumroad.com/l/ai-prompt-engineering-roman-urdu"
   }
 ];
