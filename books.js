@@ -273,6 +273,158 @@ const BOOKS = [
     paymentLink: "https://automationplaybook.gumroad.com/l/ai-prompt-engineering-roman-urdu"
   },
 
+  {
+    title: "AI Prompt Engineering",
+    author: "Aijaz Ahmed",
+    language: "Hindi",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-hi.jpg",
+    pages: 103,
+    price: "$14.99",
+    buyLabel: "हिंदी संस्करण खरीदें",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "German",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-de.jpg",
+    pages: 90,
+    price: "$14.99",
+    buyLabel: "Deutsche Ausgabe kaufen",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Spanish",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-es.jpg",
+    pages: 89,
+    price: "$14.99",
+    buyLabel: "Comprar la edición en español",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Japanese",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-ja.jpg",
+    pages: 84,
+    price: "$14.99",
+    buyLabel: "日本語版を購入",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Portuguese (Brazil)",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-pt-br.jpg",
+    pages: 88,
+    price: "$14.99",
+    buyLabel: "Comprar a edição em português",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Korean",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-ko.jpg",
+    pages: 78,
+    price: "$14.99",
+    buyLabel: "한국어판 구매하기",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Indonesian",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-id.jpg",
+    pages: 89,
+    price: "$14.99",
+    buyLabel: "Beli edisi Bahasa Indonesia",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
+  {
+    title: "AI Prompt Engineering",
+    author: "Victor Hale",
+    language: "Malay",
+    category: "ai-tools",
+    cover: "assets/cover-prompt-ms.jpg",
+    pages: 89,
+    price: "$14.99",
+    buyLabel: "Beli edisi Bahasa Melayu",
+    description: [
+      "All 11 parts in one PDF — ChatGPT prompts, image generation, data analysis and full-stack projects",
+      "Every chapter opens with a short summary: what it covers, what you will be able to do, what it is for",
+      "Arrow step flows, then numbered steps",
+      "Complete ready-to-paste prompts — replace the marked parts and send"
+    ],
+    contents: [],               /* same 11 parts as the English edition */
+    paymentLink: ""
+  },
+
   /* ---------- Third series: YouTube Automation with AI (golden, $24.99) ---------- */
   {
     "title": "YouTube Automation with AI",
