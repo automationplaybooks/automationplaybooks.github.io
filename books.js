@@ -432,14 +432,15 @@ const BOOKS = [
     "language": "English",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-en.jpg",
-    "pages": 163,
+    "pages": 177,
     "price": "$24.99",
     "buyLabel": "Buy the English edition",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [
@@ -466,9 +467,10 @@ const BOOKS = [
       "Templates Save Your Life",
       "Extensions Make Your Work Easy",
       "Dark Tools & Hidden Sites",
-      "Build & Manage a Winning Team"
+      "Build & Manage a Winning Team",
+      "BONUS Chapter 25 — Templates, Hiring Agreements, Checklists & Fast Monetization Plan"
     ],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/zrswur"
   },
 
   {
@@ -477,18 +479,19 @@ const BOOKS = [
     "language": "Roman Urdu",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-roman-urdu.jpg",
-    "pages": 172,
+    "pages": 185,
     "price": "$24.99",
     "buyLabel": "Roman Urdu edition khareeden",
     "description": [
-      "Saaray 24 chapters ek hi PDF mein — strategies, AI tools, templates aur mukammal channel growth system",
+      "Saaray 25 chapters ek hi PDF mein (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates aur mukammal channel growth system",
       "7 earning methods, multiple channels chalana, $0 se shuruaat, aur kamyabi ki science",
       "36 AI tools: script writing, voice over, video, image aur animation",
       "Templates, extensions, data system aur winning team banana",
+      "BONUS PACK shamil: templates workbook (12 sheets, Fast Monetization Tracker samait), hiring agreements, checklists aur Fast Monetization Plan",
       "Har chapter ki shuruaat mein short summary, arrow step flows, numbered steps aur poora ready-to-paste prompt"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/joioqpa"
   },
 
   {
@@ -497,18 +500,19 @@ const BOOKS = [
     "language": "Hindi",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-hi.jpg",
-    "pages": 150,
+    "pages": 163,
     "price": "$24.99",
     "buyLabel": "हिंदी संस्करण खरीदें",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/jnklmd"
   },
 
   {
@@ -517,18 +521,19 @@ const BOOKS = [
     "language": "German",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-de.jpg",
-    "pages": 180,
+    "pages": 195,
     "price": "$24.99",
     "buyLabel": "Deutsche Ausgabe kaufen",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/yjxfvb"
   },
 
   {
@@ -537,18 +542,19 @@ const BOOKS = [
     "language": "Spanish",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-es.jpg",
-    "pages": 177,
+    "pages": 192,
     "price": "$24.99",
     "buyLabel": "Comprar la edición en español",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/stndn"
   },
 
   {
@@ -557,18 +563,19 @@ const BOOKS = [
     "language": "Japanese",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-ja.jpg",
-    "pages": 178,
+    "pages": 193,
     "price": "$24.99",
     "buyLabel": "日本語版を購入",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/sismay"
   },
 
   {
@@ -577,18 +584,19 @@ const BOOKS = [
     "language": "Portuguese (Brazil)",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-pt-br.jpg",
-    "pages": 178,
+    "pages": 193,
     "price": "$24.99",
     "buyLabel": "Comprar a edição em português",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/lmsitj"
   },
 
   {
@@ -597,18 +605,19 @@ const BOOKS = [
     "language": "Korean",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-ko.jpg",
-    "pages": 154,
+    "pages": 167,
     "price": "$24.99",
     "buyLabel": "한국어판 구매",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/odpka"
   },
 
   {
@@ -617,14 +626,15 @@ const BOOKS = [
     "language": "Indonesian",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-id.jpg",
-    "pages": 177,
+    "pages": 192,
     "price": "$24.99",
     "buyLabel": "Beli edisi Bahasa Indonesia",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
@@ -637,14 +647,15 @@ const BOOKS = [
     "language": "Malay",
     "category": "youtube-automation",
     "cover": "assets/cover-yt-ms.jpg",
-    "pages": 176,
+    "pages": 191,
     "price": "$24.99",
     "buyLabel": "Beli edisi Bahasa Melayu",
     "description": [
-      "All 24 chapters in one PDF — strategies, AI tools, templates and the complete channel growth system",
+      "All 25 chapters in one PDF (24 chapters + Bonus Chapter 25) — strategies, AI tools, templates and the complete channel growth system",
       "7 earning methods, running multiple channels, starting with $0, and the science of success",
       "36 AI tools exposed: script writing, voice over, video, image and animation",
       "Templates, extensions, data systems and building a winning team",
+      "BONUS PACK included: templates workbook (12 sheets incl. Fast Monetization Tracker), hiring agreements, checklists and the Fast Monetization Plan",
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
