@@ -638,7 +638,7 @@ const BOOKS = [
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/fnrbps"
   },
 
   {
@@ -659,6 +659,6 @@ const BOOKS = [
       "Every chapter opens with a short summary, arrow step flows, numbered steps and complete ready-to-paste prompts"
     ],
     "contents": [],
-    "paymentLink": ""
+    "paymentLink": "https://automationplaybook.gumroad.com/l/yesxkn"
   }
 ];
