@@ -660,5 +660,205 @@ const BOOKS = [
     ],
     "contents": [],
     "paymentLink": "https://automationplaybook.gumroad.com/l/yesxkn"
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "English",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-en.jpg",
+      "pages": 367,
+      "price": "$19.99",
+      "buyLabel": "Buy the English edition",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Aijaz Ahmed",
+      "language": "Roman Urdu",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-roman-urdu.jpg",
+      "pages": 385,
+      "price": "$19.99",
+      "buyLabel": "Roman Urdu edition khareeden",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Aijaz Ahmed",
+      "language": "Hindi",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-hi.jpg",
+      "pages": 346,
+      "price": "$19.99",
+      "buyLabel": "हिंदी संस्करण खरीदें",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "German",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-de.jpg",
+      "pages": 405,
+      "price": "$19.99",
+      "buyLabel": "Deutsche Ausgabe kaufen",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Spanish",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-es.jpg",
+      "pages": 385,
+      "price": "$19.99",
+      "buyLabel": "Comprar la edición en español",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Japanese",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-ja.jpg",
+      "pages": 368,
+      "price": "$19.99",
+      "buyLabel": "日本語版を購入",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Portuguese (Brazil)",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-pt-br.jpg",
+      "pages": 386,
+      "price": "$19.99",
+      "buyLabel": "Comprar a edição em português",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Korean",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-ko.jpg",
+      "pages": 345,
+      "price": "$19.99",
+      "buyLabel": "한국어판 구매",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Indonesian",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-id.jpg",
+      "pages": 391,
+      "price": "$19.99",
+      "buyLabel": "Beli edisi Bahasa Indonesia",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
+  },
+
+  {
+      "title": "TikTok Monetization Playbook",
+      "author": "Victor Hale",
+      "language": "Malay",
+      "category": "tiktok-automation",
+      "cover": "assets/cover-tiktok-ms.jpg",
+      "pages": 386,
+      "price": "$19.99",
+      "buyLabel": "Beli edisi Bahasa Melayu",
+      "description": [
+          "All 31 parts in one PDF — foundations, content skills and every AI niche playbook",
+          "Account setup, upload, warmup, tags, policy and copyright guidelines step by step",
+          "AI niches: influencer, fruit story, construction timelapse, talking object, baby podcast, AI vlog, horror, riddles and sports editing",
+          "Original prompt documents included in matching chapters, plus complete ready-to-paste prompts",
+          "Every chapter opens with a short summary, arrow step flows and numbered steps"
+      ],
+      "contents": [],
+      "paymentLink": ""
   }
 ];
