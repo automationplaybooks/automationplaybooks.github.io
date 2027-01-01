@@ -1,0 +1,22 @@
+name: Deploy redesign
+on:
+  push:
+    paths:
+      - redesign-deploy.zip
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract redesign and commit
+        run: |
+          unzip -o redesign-deploy.zip
+          rm -f redesign-deploy.zip
+          rm -rf __MACOSX
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Professional redesign: 58 pages SEO blog samples"
+          git push
