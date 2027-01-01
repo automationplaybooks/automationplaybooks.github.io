@@ -1,120 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Automation Playbooks — Step-by-Step Guides for YouTube, Facebook, TikTok Automation, Trading &amp; More</title>
-<meta name="description" content="Automation Playbooks: step-by-step playbooks for YouTube automation, Facebook automation, TikTok automation, trading and more, in multiple languages. First series: Chinese Clips, English Commentary — 16 parts, ready-to-paste prompts. English edition by Victor Hale, Roman Urdu edition by Aijaz Ahmed.">
-<style>
-:root{--navy:#071a3a;--navy2:#0b2a5b;--yellow:#ffc21c;--red:#e63946;--ink:#14213d;--muted:#5b6b82;--bg:#f6f8fc;--card:#fff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:56px 0 44px}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
-.eyebrow{color:var(--yellow);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
-h1{font-size:2.6rem;line-height:1.15;margin:10px 0}
-h1 .hl{color:var(--yellow)}
-.sub{color:#cfe0f5;font-size:1.08rem;max-width:34em}
-.hero img{width:100%;max-width:340px;justify-self:center;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.45)}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:999px;font-size:.85rem}
-section{padding:48px 0}
-h2{font-size:1.7rem;margin-bottom:14px}
-.lead{color:var(--muted);max-width:46em;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.card{background:var(--card);border-radius:16px;padding:26px;box-shadow:0 6px 24px rgba(7,26,58,.08);display:flex;flex-direction:column}
-.card img{width:170px;border-radius:10px;margin-bottom:16px;align-self:center}
-.card h3{font-size:1.3rem;line-height:1.3}
-.author{color:var(--muted);margin:4px 0 12px}
-.card ul{margin:0 0 18px 18px;color:#33415c}
-.price{font-size:1.9rem;font-weight:800;margin-top:auto}
-.price small{font-size:.85rem;color:var(--muted);font-weight:500}
-.buy{display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem;padding:18px;border-radius:12px;margin-top:12px}
-.buy:hover{background:#c92a37}
-.note{font-size:.9rem;color:var(--muted);text-align:center;margin-top:10px}
-.otherpay{display:block;text-align:center;font-size:.88rem;color:var(--muted);margin-top:12px}
-.otherpay:hover{color:var(--navy2)}
-.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.learn div{background:var(--card);border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(7,26,58,.06)}
-.learn b{color:var(--navy2)}
-.contents{background:var(--card);border-radius:16px;padding:10px 26px;box-shadow:0 6px 24px rgba(7,26,58,.08)}
-.contents li{list-style:none;padding:13px 0;border-bottom:1px solid #e6ecf5;display:flex;gap:14px}
-.contents li:last-child{border-bottom:none}
-.pnum{flex:0 0 74px;font-weight:800;color:var(--red)}
-.faq details{background:var(--card);border-radius:12px;padding:16px 20px;margin-bottom:12px;box-shadow:0 4px 16px rgba(7,26,58,.06)}
-.faq summary{font-weight:700;cursor:pointer}
-.faq p{color:#33415c;margin-top:8px}
-footer{background:var(--navy);color:#cfe0f5;padding:34px 0;text-align:center;font-size:.95rem}
-footer b{color:#fff}
-.brandbar{display:flex;align-items:center;gap:12px;margin-bottom:34px}
-.brandmark{background:var(--yellow);color:var(--navy);font-weight:900;border-radius:10px;padding:8px 12px;font-size:1.05rem;letter-spacing:.02em}
-.brandname{font-weight:800;font-size:1.15rem;letter-spacing:.01em}
-.brandtag{color:#cfe0f5;font-size:.9rem}
-.soon{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:22px}
-.soon div{background:var(--card);border:1.5px dashed #c4d2e6;border-radius:14px;padding:20px}
-.soon b{color:var(--navy2);display:block;margin-bottom:6px}
-.soon p{color:var(--muted);font-size:.95rem}
-.soon .tag{display:inline-block;background:#fff3d1;color:#8a6100;border:1px solid #f0d48a;font-weight:700;font-size:.78rem;padding:2px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
-.langs{display:flex;flex-wrap:wrap;gap:8px}
-.langs span{background:var(--card);border:1.5px dashed #c4d2e6;color:var(--muted);padding:6px 14px;border-radius:999px;font-size:.92rem;font-weight:600}
-@media(max-width:760px){.hero,.grid,.learn,.soon{grid-template-columns:1fr}h1{font-size:2rem}.hero img{max-width:260px}}
-.soonbtn{display:block;text-align:center;background:#eef2f9;color:var(--muted);font-weight:800;font-size:1.05rem;padding:15px;border-radius:12px;margin-top:12px;border:1.5px dashed #c4d2e6}
-.langtag{display:inline-block;background:#eef2f9;color:var(--navy2);font-weight:700;font-size:.78rem;padding:2px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.06em}
-.navlink{margin-left:auto;color:#fff;font-weight:800;text-decoration:none;background:var(--red);padding:10px 18px;border-radius:999px;white-space:nowrap}
-.navlink:hover{background:#c92a37}
-.directbtn{display:block;text-align:center;background:var(--navy2);color:#fff;text-decoration:none;font-weight:800;font-size:1.02rem;padding:14px;border-radius:12px;margin-top:10px}
-.directbtn:hover{background:var(--navy)}
-.paygrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.paycard{background:var(--card);border-radius:16px;padding:26px;box-shadow:0 6px 24px rgba(7,26,58,.08)}
-.paycard h3{font-size:1.25rem;margin-bottom:6px}
-.paycard .paynote{color:var(--muted);font-size:.94rem;margin-bottom:14px}
-.payrow{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #e6ecf5}
-.payrow:last-child{border-bottom:none}
-.payrow .plabel{flex:0 0 128px;font-weight:700;color:var(--navy2);font-size:.9rem}
-.payrow .pvalue{flex:1;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92rem}
-.copybtn{flex:0 0 auto;background:#eef2f9;border:1.5px solid #c4d2e6;color:var(--navy2);font-weight:800;font-size:.82rem;padding:7px 13px;border-radius:999px;cursor:pointer}
-.copybtn:hover{background:#dfe9f7}
-.copybtn.copied{background:#e2f5e6;border-color:#8fd0a2;color:#146c2e}
-.howto{background:#fff8e1;border:1.5px solid #f0d48a;border-radius:16px;padding:24px 26px;margin-bottom:22px}
-.howto ol{margin:8px 0 0 20px;color:#33415c}
-.warn{background:#fdecec;border:1.5px solid #f3b3ba;border-radius:16px;padding:20px 24px;margin-top:22px;color:#6d1420}
-@media(max-width:760px){.paygrid{grid-template-columns:1fr}.payrow{flex-wrap:wrap}.payrow .plabel{flex-basis:100%}.navlink{margin-left:0}.brandbar{flex-wrap:wrap}}
-</style>
-</head>
-<body>
-
-<header>
-  <div class="wrap">
-    <div class="brandbar">
-      <span class="brandmark">AP</span>
-      <span><span class="brandname">Automation Playbooks</span><br><span class="brandtag">Step-by-step playbooks · multiple languages</span></span>
-      <a class="navlink" href="#payment">Payment Options</a>
-    </div>
-  </div>
-  <div class="wrap hero">
-    <div>
-      <p class="eyebrow">Automation Playbooks · First Series</p>
-      <h1>Step-by-step playbooks for <span class="hl">automation</span> — and more</h1>
-      <p class="sub">Automation Playbooks publishes complete, written-out guides for YouTube automation, Facebook automation, TikTok automation, trading and more — every step in order, with exact settings and ready-to-paste prompts, in multiple languages. Our first shelf is below: <b>Chinese Clips, English Commentary</b> — find a viral Chinese clip, rewrite its script, generate the voice, edit on your phone, add captions, thumbnail and SEO, with nothing left to guess.</p>
-      <div class="badges">
-        <span>YouTube automation</span><span>Facebook automation</span><span>TikTok automation</span>
-        <span>Trading</span><span>Multiple languages</span><span>PDF download</span>
-      </div>
-    </div>
-    <img src="assets/cover-artwork.jpg" alt="Book cover artwork: a smartphone playing a Chinese street clip, voice waveform and speech bubbles in different languages">
-  </div>
-</header>
-
-<!-- Book shelves are rendered automatically from books.js.
-     To add a book or a payment link, edit books.js only. -->
-<div id="shelves"></div>
-
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automation Playbooks — YouTube, TikTok &amp; AI Automation Books in 10 Languages</title><meta name="description" content="Step-by-step playbooks for YouTube automation, TikTok monetization and AI prompt engineering. Ready-to-paste prompts, checklists, bonus packs. Instant PDF download."><link rel="canonical" href="https://automationplaybooks.github.io/">
+<meta property="og:title" content="Automation Playbooks — YouTube, TikTok &amp; AI Automation Books in 10 Languages"><meta property="og:description" content="Step-by-step playbooks for YouTube automation, TikTok monetization and AI prompt engineering. Ready-to-paste prompts, checklists, bonus packs. Instant PDF download."><meta property="og:type" content="website"><meta property="og:url" content="https://automationplaybooks.github.io/">
+<link rel="stylesheet" href="/assets/style.css"></head><body>
+<header><div class="wrap"><nav><a class="brand" href="/">Automation <span>Playbooks</span></a>
+<a href="/all-books/">All Books</a><a href="/categories/youtube/">YouTube</a><a href="/categories/ai/">AI &amp; Prompts</a><a href="/categories/tiktok/">TikTok</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<header style="padding-top:0"><div class="wrap hero"><h1>Step-by-step playbooks to <span class="hl">automate &amp; grow</span></h1>
+<p class="sub">Practical guides for YouTube automation, TikTok monetization and AI prompt engineering — complete ready-to-paste prompts, checklists and bonus packs, in 10 languages.</p>
+<a class="cta" href="/all-books/">Shop Books</a><a class="cta alt" href="/blog/">Free Guides</a></div></header>
+<section><div class="wrap"><h2>Featured Books</h2><p class="lead">Four complete playbooks, each in 10 language editions. One big Buy button — instant PDF download after payment.</p><div class="grid"><div class="card" data-title="chinese clips, english commentary" data-lang="English" data-cat="youtube">
+<span class="langtag">English · 116 pages</span><a href="/books/chinese-clips-commentary/en/"><img src="/assets/cover-en.jpg" alt="Chinese Clips, English Commentary cover" loading="lazy"></a>
+<h3><a href="/books/chinese-clips-commentary/en/" style="color:inherit;text-decoration:none">Chinese Clips, English Commentary</a></h3><p class="author">by Victor Hale</p>
+<div class="price">$14.99 <small>PDF</small></div><a class="buy" href="https://automationplaybook.gumroad.com/l/xyqkxe">Buy Now — $14.99</a><p class="note">Instant PDF download after payment</p><a class="otherpay" href="/#payment">Other payment options</a></div><div class="card" data-title="ai prompt engineering" data-lang="English" data-cat="ai">
+<span class="langtag">English · 85 pages</span><a href="/books/ai-prompt-engineering/en/"><img src="/assets/cover-prompt-en.jpg" alt="AI Prompt Engineering cover" loading="lazy"></a>
+<h3><a href="/books/ai-prompt-engineering/en/" style="color:inherit;text-decoration:none">AI Prompt Engineering</a></h3><p class="author">by Victor Hale</p>
+<div class="price">$14.99 <small>PDF</small></div><a class="buy" href="https://automationplaybook.gumroad.com/l/ai-prompt-engineering-english">Buy Now — $14.99</a><p class="note">Instant PDF download after payment</p><a class="otherpay" href="/#payment">Other payment options</a></div><div class="card" data-title="youtube automation with ai" data-lang="English" data-cat="youtube">
+<span class="langtag">English · 177 pages</span><a href="/books/youtube-automation-with-ai/en/"><img src="/assets/cover-yt-en.jpg" alt="YouTube Automation with AI cover" loading="lazy"></a>
+<h3><a href="/books/youtube-automation-with-ai/en/" style="color:inherit;text-decoration:none">YouTube Automation with AI</a></h3><p class="author">by Victor Hale</p>
+<div class="price">$24.99 <small>PDF</small></div><a class="buy" href="https://automationplaybook.gumroad.com/l/zrswur">Buy Now — $24.99</a><p class="note">Instant PDF download after payment</p><a class="otherpay" href="/#payment">Other payment options</a></div><div class="card" data-title="tiktok monetization playbook" data-lang="English" data-cat="tiktok">
+<span class="langtag">English · 367 pages</span><a href="/books/tiktok-monetization-playbook/en/"><img src="/assets/cover-tiktok-en.jpg" alt="TikTok Monetization Playbook cover" loading="lazy"></a>
+<h3><a href="/books/tiktok-monetization-playbook/en/" style="color:inherit;text-decoration:none">TikTok Monetization Playbook</a></h3><p class="author">by Victor Hale</p>
+<div class="price">$19.99 <small>PDF</small></div><a class="buy" href="/#payment">Buy direct — $19.99</a><p class="note">PayPal, Payoneer or crypto — PDF sent to your email after payment confirms.</p></div></div></div></section>
+<section><div class="wrap"><h2>Browse by Category</h2><div class="grid">
+<div class="card"><h3><a href="/categories/youtube/">YouTube Automation</a></h3><p class="author">20 editions — Chinese Clips commentary + YouTube Automation with AI.</p></div>
+<div class="card"><h3><a href="/categories/ai/">AI Tools &amp; Prompt Engineering</a></h3><p class="author">10 editions — ChatGPT prompts, image generation, data analysis, full-stack projects.</p></div>
+<div class="card"><h3><a href="/categories/tiktok/">TikTok Automation</a></h3><p class="author">10 editions — AI niches, prompts &amp; account setup, all 31 parts.</p></div></div></div></section>
+<section><div class="wrap"><h2>Why Automation Playbooks?</h2><div class="grid">
+<div class="card"><h3>Step by step</h3><p class="author">Arrow flows and numbered steps — you always know the next button.</p></div>
+<div class="card"><h3>Ready prompts</h3><p class="author">Complete copy-paste prompts inside, not hints.</p></div>
+<div class="card"><h3>10 languages</h3><p class="author">English, Roman Urdu, Hindi, German, Spanish, Japanese, Portuguese, Korean, Indonesian, Malay.</p></div>
+<div class="card"><h3>Free samples</h3><p class="author">Read the first pages of every book before you buy.</p></div></div></div></section>
 <section id="payment" style="padding-top:0">
   <div class="wrap">
     <h2>Other Payment Options</h2>
     <p class="lead"><b>Most buyers use the Buy Now button above — instant download. These options are only if you prefer to pay directly.</b></p>
-    <p class="lead">Each book's price is shown on its card — Chinese Clips and AI Prompt Engineering <b>$14.99</b>, YouTube Automation with AI <b>$24.99</b>. You can pay directly using any option below — PayPal, Payoneer bank transfer, or crypto. Use the Copy button next to each detail so nothing is typed wrong.</p>
+    <p class="lead">Each book's price is shown on its card — Chinese Clips and AI Prompt Engineering <b>$14.99</b>, TikTok Monetization Playbook <b>$19.99</b>, YouTube Automation with AI <b>$24.99</b>. You can pay directly using any option below — PayPal, Payoneer bank transfer, or crypto. Use the Copy button next to each detail so nothing is typed wrong.</p>
 
     <div class="howto">
       <b>How it works</b>
@@ -169,171 +88,6 @@ footer b{color:#fff}
     </div>
   </div>
 </section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>What you will learn</h2>
-    <div class="learn">
-      <div><b>Find the clip</b><p>Study Shorts that already get views, build a source list, pick a proven clip and trace the original.</p></div>
-      <div><b>Rewrite the script</b><p>Complete ChatGPT prompts that turn a clip into a clean English commentary script.</p></div>
-      <div><b>Make the voice</b><p>Generate the voiceover and fit it to the clip, including a full Arabic-voiceover workflow.</p></div>
-      <div><b>Edit on mobile</b><p>CapCut editing, styled captions, removing endings, and aligning voice to picture.</p></div>
-      <div><b>Thumbnail &amp; SEO</b><p>A thumbnail master prompt, plus titles and descriptions generated with ChatGPT.</p></div>
-      <div><b>Channel setup &amp; fixes</b><p>Brand account conversion, bulk channel management, and fixing the 0-views problem.</p></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Contents — all 16 parts</h2>
-    <p class="lead">Each part is its own separated section in the book, with its own summary, tools list and step flow.</p>
-    <ol class="contents" id="contents-list"></ol>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Who this is for</h2>
-    <p class="lead">Beginners who want the whole commentary-Shorts workflow written down in one place — no hunting through videos, no guessing which button comes next. Everything is shown on a phone with free or common tools: ChatGPT, CapCut, YouTube and a voice tool. If you can copy, paste and follow numbered steps, you can follow this book.</p>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>More playbooks in preparation</h2>
-    <p class="lead">New shelves are being prepared. When each playbook is ready, it will appear above with its own edition cards.</p>
-    <div class="soon" id="soon-shelves"></div>
-  </div>
-</section>
-
-<section style="padding-top:0" class="faq">
-  <div class="wrap">
-    <h2>Questions</h2>
-    <details><summary>What format is the book?</summary><p>A PDF you can read on your phone or computer. All 16 parts included in every edition: English 87 pages, Roman Urdu 91, Hindi 82, German 82, Spanish 74, Japanese 97, Korean 81, Brazilian Portuguese 78.</p></details>
-    <details><summary>How do I get it after buying?</summary><p>Tap <b>Buy Now</b> on your edition and pay — the PDF downloads instantly after payment. If you prefer to pay directly (PayPal, Payoneer or crypto), see <a href="#payment">Other Payment Options</a> and email your payment proof with the language you want; the PDF is then sent to your email.</p></details>
-    <details><summary>Which language should I choose?</summary><p>The first series is available in 8 language editions: English, Roman Urdu, Hindi, German, Spanish, Japanese, Korean and Brazilian Portuguese. Pick the edition whose explanations you read most easily — in every edition, tool names, button names and prompts are in English exactly as on screen.</p></details>
-    <details><summary>Do I need paid tools?</summary><p>The workflow is built around ChatGPT, CapCut and YouTube on a phone. Where a tool has a free tier, the steps use it; the book marks every setting so you can follow along.</p></details>
-    <details><summary>Is this a video course?</summary><p>No — it is a written step-by-step guide. That is the point: every step, prompt and setting is on paper, so you never have to scrub through a video to find one button.</p></details>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <p><b>Automation Playbooks</b> — step-by-step playbooks for YouTube, Facebook and TikTok automation, trading and more.</p>
-    <p>First series: <b>Chinese Clips commentary</b> — 8 language editions by <b>Victor Hale</b> and <b>Aijaz Ahmed</b></p>
-    <p>Tap <b>Buy Now</b> on any edition — instant PDF download after payment. Prefer to pay directly? See <a href="#payment" style="color:#ffc21c">Other Payment Options</a>.</p>
-  </div>
-</footer>
-
-<script src="books.js"></script>
-<script>
-/* Renders shelves + cards from books.js. No build step.
-   A book with a real paymentLink shows ONE big Buy Now button
-   (instant download) plus a small Other payment options link.
-   Empty/REPLACE-ME shows a Buy direct button to #payment. */
-(function () {
-  function esc(t) {
-    return String(t == null ? "" : t)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-  function isLive(book) {
-    var link = (book.paymentLink || "").trim();
-    return link !== "" && link.indexOf("REPLACE-ME") === -1;
-  }
-  function card(book) {
-    var live = isLive(book);
-    var meta = "by <b>" + esc(book.author) + "</b> · " + esc(book.language) + " edition" +
-      (book.pages ? " · " + esc(book.pages) + " pages" : "");
-    var bullets = (book.description || []).map(function (d) {
-      return "<li>" + esc(d) + "</li>";
-    }).join("");
-    var action = live
-      ? '<a class="buy" href="' + esc(book.paymentLink) + '">Buy Now — ' +
-          esc(book.price) + "</a>" +
-        '<p class="note">Instant PDF download after payment</p>' +
-        '<a class="otherpay" href="#payment">Other payment options</a>'
-      : '<a class="buy" href="#payment">Buy direct — ' +
-          esc(book.price) + "</a>" +
-        '<p class="note">PayPal, Payoneer or crypto — PDF sent to your email after payment confirms.</p>';
-    return '<article class="card">' +
-      '<span class="langtag">' + esc(book.language) + "</span>" +
-      '<img src="' + esc(book.cover) + '" alt="' + esc(book.title) +
-        " — " + esc(book.language) + " edition cover by " + esc(book.author) + '">' +
-      "<h3>" + esc(book.title) + "</h3>" +
-      '<p class="author">' + meta + "</p>" +
-      "<ul>" + bullets + "</ul>" +
-      '<p class="price">' + esc(book.price) + " <small>one-time · PDF</small></p>" +
-      action + "</article>";
-  }
-
-  var shelvesHtml = "", soonHtml = "";
-  CATEGORIES.forEach(function (cat) {
-    var books = BOOKS.filter(function (b) { return b.category === cat.id; });
-    if (books.length) {
-      shelvesHtml += '<section><div class="wrap">' +
-        "<h2>" + esc(cat.name) + "</h2>" +
-        '<p class="lead">' + esc(cat.blurb) + "</p>" +
-        '<div class="grid">' + books.map(card).join("") + "</div>" +
-        "</div></section>";
-    } else {
-      soonHtml += "<div>" + '<span class="tag">In preparation</span>' +
-        "<b>" + esc(cat.name) + "</b><p>" + esc(cat.blurb) + "</p></div>";
-    }
-  });
-  document.getElementById("shelves").innerHTML = shelvesHtml;
-  document.getElementById("soon-shelves").innerHTML = soonHtml;
-
-  /* Contents list: first book that has one. */
-  var withContents = BOOKS.filter(function (b) {
-    return b.contents && b.contents.length;
-  })[0];
-  if (withContents) {
-    document.getElementById("contents-list").innerHTML =
-      withContents.contents.map(function (part, i) {
-        return '<li><span class="pnum">Part ' + (i + 1) + "</span><span>" +
-          esc(part) + "</span></li>";
-      }).join("");
-  }
-})();
-
-/* Copy-to-clipboard for Payment Options buttons. Plain JS,
-   with a fallback for older browsers. */
-(function () {
-  function fallbackCopy(text, done) {
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand("copy"); done(true); }
-    catch (e) { done(false); }
-    document.body.removeChild(ta);
-  }
-  document.querySelectorAll(".copybtn").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var text = btn.getAttribute("data-copy") || "";
-      function done(ok) {
-        btn.textContent = ok ? "Copied ✓" : "Copy failed";
-        btn.classList.toggle("copied", ok);
-        setTimeout(function () {
-          btn.textContent = "Copy";
-          btn.classList.remove("copied");
-        }, 2000);
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(
-          function () { done(true); },
-          function () { fallbackCopy(text, done); }
-        );
-      } else {
-        fallbackCopy(text, done);
-      }
-    });
-  });
-})();
-</script>
-</body>
-</html>
+<footer><div class="wrap"><p><b>Automation Playbooks</b> — Learn Smarter. Automate Better.</p>
+<p><a href="/faq/">FAQ</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refund/">Refund Policy</a> · <a href="/contact/">Contact</a></p>
+<p>Tap <b>Buy Now</b> on any edition — instant PDF download after payment. Prefer to pay directly? See <a href="/#payment">Other Payment Options</a>.</p></div></footer><script>document.querySelectorAll('.copybtn').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';b.classList.add('copied')})</script></body></html>
