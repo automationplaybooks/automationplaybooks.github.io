@@ -506,7 +506,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/hycmet"
   },
 
   {
@@ -525,7 +525,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/njyeq"
   },
 
   {
@@ -544,7 +544,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/ajmrkf"
   },
 
   {
@@ -563,7 +563,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/ognozp"
   },
 
   {
@@ -582,7 +582,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/zzulih"
   },
 
   {
@@ -601,7 +601,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/jmmaup"
   },
 
   {
@@ -620,7 +620,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/clqmb"
   },
 
   {
@@ -639,7 +639,7 @@ const BOOKS = [
       "Complete ready-to-paste prompts — replace the marked parts and send"
     ],
     contents: [],               /* same 11 parts as the English edition */
-    paymentLink: ""
+    paymentLink: "https://automationplaybook.gumroad.com/l/cnrxkt"
   },
 
   /* ---------- Third series: YouTube Automation with AI (golden, $24.99) ---------- */
