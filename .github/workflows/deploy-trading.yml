@@ -1,0 +1,35 @@
+name: Deploy trading
+on:
+  push:
+    paths: ['trading-deploy.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          if [ ! -f trading-deploy.zip ]; then gh release download deploy-trading-temp --pattern trading-deploy.zip --repo "$GITHUB_REPOSITORY"; fi
+          rm -rf /tmp/pkg && mkdir -p /tmp/pkg
+          unzip -o -q trading-deploy.zip -d /tmp/pkg
+          find /tmp/pkg -maxdepth 3 -print | head -n 300
+          src=/tmp/pkg
+          count=$(find /tmp/pkg -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ]; then only=$(find /tmp/pkg -mindepth 1 -maxdepth 1); if [ -d "$only" ]; then src="$only"; fi; fi
+          echo "Source: $src"
+          cp -a "$src"/. .
+          rm -f trading-deploy.zip .github/workflows/deploy-trading.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Deploy trading category (20 editions)'
+          git push
+          gh release delete deploy-trading-temp --cleanup-tag --yes --repo "$GITHUB_REPOSITORY" || true
